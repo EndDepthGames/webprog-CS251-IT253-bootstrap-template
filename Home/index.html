@@ -3,117 +3,117 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="My personal homepage HD: the things I like, where I eat, and where I'm headed." 
-  <meta name="The creator of this is HD (High definition)" content="Holden" />
-  <title>Home</title>
+  <title>Holden | Home</title>
 
-  <!-- putting a dog emoji for my 2 chubby doggy -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐶</text></svg>" />
-
-  <!-- this will be my bootstrap when I look on YouTube for what to do for my bootstrap and ideas to put it in-->
+  <!-- bootstrap css -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" />
-  <!-- this will be my custom styles to implement -->
+  <!-- my css -->
   <link href="css/styles.css" rel="stylesheet" />
 </head>
 
-<body class="d-flex flex-column min-vh-100">
+<body>
 
-  <!-- this will be my experimental navbar; it might work or not, but I'm hoping -->
+  <!-- navbar -->
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
     <div class="container">
-      <a class="navbar-brand" href="#top">Holden</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-              data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-              aria-expanded="false" aria-label="Toggle navigation">
+      <a class="navbar-brand" href="#home">Holden</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navbarSupportedContent">
-        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#top">Home</a></li>
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="#likes">Likes</a></li>
-          <li class="nav-item"><a class="nav-link" href="#food">Food &amp; spots</a></li>
+          <li class="nav-item"><a class="nav-link" href="#food">Food &amp; Spots</a></li>
           <li class="nav-item"><a class="nav-link" href="#goal">Goal</a></li>
         </ul>
       </div>
     </div>
   </nav>
 
-  <main class="flex-grow-1">
+  <!-- HOME -->
+  <section id="home" class="py-5">
+    <div class="container text-center">
+      <!-- profile picture, centered on top of the text -->
+      <img src="images/profile.jpg" class="profile-pic rounded-circle border border-4 border-white d-block mx-auto mb-3" alt="Holden" />
 
-    <!-- my introduction -->
-    <header id="top" class="py-5 bg-light border-bottom">
-      <div class="container text-center py-4">
-        <h1 class="display-5 fw-bold">Hello my name is Holden nice to meet yall</h1>
-        <p class="lead mb-0">This is still my work-in-progress project so pls don judge me :)</p>
+      <div class="home-box p-4 rounded bg-white bg-opacity-75">
+        <h1 class="fw-bold">Hey, I'm Holden.</h1>
+        <p class="lead mb-0">Nice to meet you sir/ma'am :)</p>
       </div>
-    </header>
-
-    <!-- this will make my thing inside of the container not go out and destroy my work -->
-    <div class="container my-5">
-
-      <!-- my likes -->
-      <section id="likes" class="mb-4">
-        <div class="row g-3">
-          <div class="col-12 col-md-6">
-            <div class="card h-100 border-2 border-primary">
-              <div class="card-body">
-                <h2 class="h4 card-title">Stuff I like</h2>
-                <p class="card-text">Dogs, burgers, games, and anime.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-12 col-md-6">
-            <div class="card h-100 border-2 border-secondary">
-              <div class="card-body">
-                <h2 class="h4 card-title">Dogs, specifically: pugs, golden retriever, labrador</h2>
-                <p class="card-text">Especially chubby, wrinkly dogs that are super friendly.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- this will be my favorite place and food to eat -->
-      <section id="food" class="mb-4">
-        <div class="row g-3">
-          <div class="col-12 col-md-6">
-            <div class="card h-100 border-2 border-success">
-              <div class="card-body">
-                <h2 class="h4 card-title">Places to eat</h2>
-                <p class="card-text">Hooters, Ford's Garage, and Dead Bobs.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-12 col-md-6">
-            <div class="card h-100 border-2 border-warning">
-              <div class="card-body">
-                <h2 class="h4 card-title">Favorite spot</h2>
-                <p class="card-text">Just staying home, playing games, and reading manga.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- my top goal -->
-      <section id="goal">
-        <div class="card border-2 border-dark">
-          <div class="card-body">
-            <h2 class="h4 card-title">The goal</h2>
-            <p class="card-text mb-0">Be a successful investor and chill without doing much :)</p>
-          </div>
-        </div>
-      </section>
     </div>
-  </main>
+  </section>
 
-  <footer class="py-3 bg-dark text-white-50 text-center small">
-    <div class="container">&copy; <span id="year">2026</span> Holden. Built with Bootstrap 5.</div>
+  <!-- LIKES -->
+  <section id="likes" class="py-5">
+    <div class="container">
+      <img src="images/dog.jpg" class="img-fluid rounded section-img mb-3" alt="dog" />
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card h-100 border-2 border-primary">
+            <div class="card-body">
+              <h2 class="h4">Stuff I like</h2>
+              <p class="mb-0">Dogs, burgers, games, and anime.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100 border-2 border-secondary">
+            <div class="card-body">
+              <h2 class="h4">Dogs, specifically</h2>
+              <p class="mb-0">Especially chubby, wrinkly dogs that are super friendly.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOD & SPOTS -->
+  <section id="food" class="py-5">
+    <div class="container">
+      <img src="images/burger.jpg" class="img-fluid rounded section-img mb-3" alt="burger" />
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card h-100 border-2 border-success">
+            <div class="card-body">
+              <h2 class="h4">Places to eat</h2>
+              <p class="mb-0">Hooters, Ford's Garage, and Dead Bobs.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100 border-2 border-warning">
+            <div class="card-body">
+              <h2 class="h4">Favorite spot</h2>
+              <p class="mb-0">Just staying home, playing games, and reading manga.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOAL -->
+  <section id="goal" class="py-5">
+    <div class="container">
+      <img src="images/goal.jpg" class="img-fluid rounded section-img mb-3" alt="investing" />
+      <div class="card border-2 border-dark">
+        <div class="card-body">
+          <h2 class="h4">The goal</h2>
+          <p class="mb-0">Be a successful investor and chill without doing much :)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-3 bg-dark text-white text-center">
+    <small>&copy; 2026 Holden</small>
   </footer>
 
-  <!-- this will be my bootstrap js  -->
+  <!-- bootstrap js -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-  <!-- this will be my custom js at work  -->
+  <!-- my js -->
   <script src="js/scripts.js"></script>
 </body>
 </html>
