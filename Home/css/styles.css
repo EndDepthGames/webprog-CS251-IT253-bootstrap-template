@@ -1,4 +1,4 @@
-/* General Page Styling with Ocean Blue Background */
+/* General Page Styling with Ocean Blue Background for my protfolio*/
 body {
     background: linear-gradient(135deg, #005c97 0%, #363795 100%);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -16,7 +16,7 @@ html {
     border-bottom: 1px solid rgba(255, 255, 255, 0.15);
 }
 
-/* Profile Image Hover Effect */
+/* Profile Image Hover Effect for better web*/
 .profile-img {
     width: 150px;
     height: 150px;
@@ -28,7 +28,7 @@ html {
     transform: scale(1.05);
 }
 
-/* Card Styling & Subtle Lift Animation */
+/* Card Styling & Lift Animation */
 .custom-card {
     border-radius: 12px;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
