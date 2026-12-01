@@ -7,15 +7,15 @@ document.addEventListener("DOMContentLoaded", function () {
         yearSpan.textContent = new Date().getFullYear();
     }
 
-    // 2. Interactive "Say Hi!" button in the Hero section
+    // 2. Interactive "Surprise" button in the 
     const greetBtn = document.getElementById("greetBtn");
     const greetMessage = document.getElementById("greetMessage");
 
     const greetings = [
-        "Thanks for visiting my page!",
-        "Welcome to my Web Programming project!",
-        "Hope you're having a great day coding!",
-        "Feel free to check out my coursework and hobbies below!"
+        "Whoever moves is gay",
+        "Rawr",
+        "Can I get an UwU",
+        "Who is a good boy? " Yes, you are"
     ];
 
     if (greetBtn && greetMessage) {
