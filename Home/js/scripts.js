@@ -1,20 +1,28 @@
-// get all the nav links for my web
-var navLinks = document.getElementsByClassName("nav-link");
-
-// when you click a link, it turns white (is active) and the others don't
-for (var i = 0; i < navLinks.length; i++) {
-  navLinks[i].addEventListener("click", function () {
-    // take active off every link
-    for (var j = 0; j < navLinks.length; j++) {
-      navLinks[j].classList.remove("active");
+// Wait for the DOM to fully load before running scripts
+document.addEventListener("DOMContentLoaded", function () {
+    
+    // 1. Automatically set the current year in the footer
+    const yearSpan = document.getElementById("currentYear");
+    if (yearSpan) {
+        yearSpan.textContent = new Date().getFullYear();
     }
-    // put active on the one I clicked
-    this.classList.add("active");
 
-    // close the menu 
-    var menu = document.getElementById("navbarSupportedContent");
-    if (menu.classList.contains("show")) {
-      menu.classList.remove("show");
+    // 2. Interactive "Say Hi!" button in the Hero section
+    const greetBtn = document.getElementById("greetBtn");
+    const greetMessage = document.getElementById("greetMessage");
+
+    const greetings = [
+        "Thanks for visiting my page!",
+        "Welcome to my Web Programming project!",
+        "Hope you're having a great day coding!",
+        "Feel free to check out my coursework and hobbies below!"
+    ];
+
+    if (greetBtn && greetMessage) {
+        greetBtn.addEventListener("click", function () {
+            // Pick a random greeting from the array
+            const randomIndex = Math.floor(Math.random() * greetings.length);
+            greetMessage.textContent = greetings[randomIndex];
+        });
     }
-  });
-}
+});
