@@ -8,8 +8,8 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
    // 2. Interactive "Say Hi!" button in the Hero section
-    greetBtn = document.getElementById("greetBtn");
-    greetMessage = document.getElementById("greetMessage");
+    const greetBtn = document.getElementById("greetBtn");
+    const greetMessage = document.getElementById("greetMessage");
 
     greetings = [
         "Whoever moves is gay",
