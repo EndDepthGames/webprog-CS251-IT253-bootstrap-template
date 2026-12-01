@@ -2,16 +2,16 @@
 document.addEventListener("DOMContentLoaded", function () {
     
     // 1. Automatically set the current year in the footer
-    yearSpan = document.getElementById("currentYear");
+    const yearSpan = document.getElementById("currentYear");
     if (yearSpan) {
         yearSpan.textContent = new Date().getFullYear();
     }
 
-   // 2. Interactive "Say Hi!" button in the Hero section
+    // 2. Interactive "Say Hi!" button in the Hero section
     const greetBtn = document.getElementById("greetBtn");
     const greetMessage = document.getElementById("greetMessage");
 
-    greetings = [
+    const greetings = [
         "Whoever moves is gay",
         "Rawr",
         "Can I get an UwU",
@@ -21,7 +21,9 @@ document.addEventListener("DOMContentLoaded", function () {
     if (greetBtn && greetMessage) {
         greetBtn.addEventListener("click", function () {
             // Pick a random greeting from the array
-            randomIndex = Math.floor(Math.random() * greetings.length);
+            const randomIndex = Math.floor(Math.random() * greetings.length);
             greetMessage.textContent = greetings[randomIndex];
         });
     }
+
+});
