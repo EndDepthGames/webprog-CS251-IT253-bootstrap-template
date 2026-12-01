@@ -1,4 +1,4 @@
-// Wait for the DOM to fully load before running scripts
+// To help my JS work since it won't work sometimes when it loads
 document.addEventListener("DOMContentLoaded", function () {
     
     // 1. Automatically set the current year in the footer
@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", function () {
         yearSpan.textContent = new Date().getFullYear();
     }
 
-    // 2. Interactive button in the Hero section
+    // 2. Interactive button for the surprise
     const greetBtn = document.getElementById("greetBtn");
     const greetMessage = document.getElementById("greetMessage");
 
