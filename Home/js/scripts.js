@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded", function () {
         yearSpan.textContent = new Date().getFullYear();
     }
 
-    // 2. Dynamic Greeting based on time of day (like the reference card)
+    // 2. Dynamic Greeting based on time of day (like the reference card).
     const timeGreeting = document.getElementById("timeGreeting");
     if (timeGreeting) {
         const hour = new Date().getHours();
