@@ -15,7 +15,7 @@ document.addEventListener("DOMContentLoaded", function () {
         "Whoever moves is gay",
         "Rawr",
         "Can I get an UwU",
-        "Who is a good boy? " Yes, you are"
+        "Who is a good boy?
     ];
 
     if (greetBtn && greetMessage) {
