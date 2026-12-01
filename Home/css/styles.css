@@ -19,7 +19,7 @@ body::before {
   height: 100%;
   z-index: -1;
   background-color: #4a5568; 
-  background-image: url("Screenshot 2026-01-30 123922.png");
+  background-image: url("https://github.com/EndDepthGames/webprog-CS251-IT253-bootstrap-template/blob/main/Home/Screenshot%202026-01-30%20123922.png");
   background-size: cover;
   background-position: center;
   filter: blur(5px);
