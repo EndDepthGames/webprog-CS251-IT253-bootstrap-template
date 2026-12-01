@@ -3,149 +3,242 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Profile </title>
+    <title>Holden | Personal Profile</title>
     <!-- Bootstrap 5 CSS CDN -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- My custom CSS -->
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
-    <!-- The navigation Bar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
-        <div class="container">
-            <a class="navbar-brand fw-bold" href="#">Portfolio</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+    <!-- Floating Pill Navbar -->
+    <div class="container pt-4 pb-3">
+        <nav class="navbar navbar-expand-md bento-nav mx-auto px-4 py-2 shadow-sm">
+            <a class="navbar-brand fw-bold brand-logo" href="#">• HOLDEN</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#bentoNavbar">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link active" href="#about">About Me</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#coursework">Coursework</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+            <div class="collapse navbar-collapse justify-content-end" id="bentoNavbar">
+                <ul class="navbar-nav gap-md-3">
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="#me">Me</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="#gallery">Scrapbook</a></li>
                 </ul>
             </div>
-        </div>
-    </nav>
+        </nav>
+    </div>
 
-    <!-- My header Section -->
-    <header class="hero-section text-center text-white py-5">
-        <div class="container">
-            <img src="Screenshot 2026-12-01 211227.png" alt="Profile Picture" class="rounded-circle border border-4 border-light shadow mb-3 profile-img">
-            <h1 class="display-5 fw-bold">Hello, I'm Holden!</h1>
-            <p class="lead mb-4">BS Information Technology Student and I'm in Web Programming</p>
-            <button id="greetBtn" class="btn btn-light btn-lg px-4 fw-semibold shadow-sm">Tap me for a suprise</button>
-            <p id="greetMessage" class="mt-3 fw-medium"></p>
-        </div>
-    </header>
+    <!-- Main Bento Grid Layout -->
+    <main id="me" class="container my-3 pb-5">
+        <div class="row g-4 align-items-stretch">
 
-    <!-- My main content container -->
-    <main class="container my-5">
+            <!-- LEFT COLUMN: Profile Card + Badges -->
+            <div class="col-lg-4">
+                <div class="bento-card h-100 p-4 d-flex flex-column justify-content-between text-center">
+                    <div>
+                        <!-- Top Meta Info -->
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="meta-pill">AGE 20 • PASIG</span>
+                            <span class="meta-text fw-bold">BSIT</span>
+                        </div>
 
-        <!-- About Me Section -->
-        <section id="about" class="row justify-content-center mb-5">
-            <div class="col-md-8 text-center">
-                <div class="card shadow-sm border-0 p-4 custom-card">
-                    <h2 class="h3 fw-bold mb-3 text-primary">About Me</h2>
-                    <p class="text-muted mb-0">
-                        I am a 20-year-old undergraduate student in Information Technology. 
-                        I enjoy learning new stuff but not programming. I hate that, but the rest is fine for me. I enjoy the rest, and I am a dog lover, and I'm pretty friendly 
+                        <!-- Tall Rounded Portrait -->
+                        <div class="portrait-wrapper mb-3">
+                            <img src="Screenshot 2026-12-01 211227.png" alt="Holden Profile Picture" class="portrait-img">
+                        </div>
+
+                        <!-- Hobby & Personality Pills -->
+                        <div class="d-flex flex-wrap justify-content-center gap-2 my-3">
+                            <span class="trait-pill pill-blue">BSIT @ APC</span>
+                            <span class="trait-pill pill-indigo">Web Programming</span>
+                            <span class="trait-pill pill-cyan">Dog Lover</span>
+                            <span class="trait-pill pill-blue">Gamer</span>
+                            <span class="trait-pill pill-indigo">Manga & Manhwa</span>
+                            <span class="trait-pill pill-cyan">Comsec Fan</span>
+                            <span class="trait-pill pill-soft">Pretty Friendly</span>
+                            <span class="trait-pill pill-soft">Watching Shows</span>
+                            <span class="trait-pill pill-alert">Not a fan of coding (still surviving!)</span>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Quote -->
+                    <p class="fst-italic text-muted small mb-0 mt-2">
+                        "Doing assignments if there is one."
                     </p>
                 </div>
             </div>
-        </section>
 
-        <!-- My Experiences -->
-        <section id="coursework" class="mb-5 text-center">
-            <h2 class="h3 fw-bold mb-4 text-white">Experience</h2>
-            <div class="row g-4 justify-content-center">
-                <div class="col-md-4">
-                    <div class="card h-100 shadow-sm border-0 p-3 custom-card">
-                        <div class="card-body">
-                            <h5 class="card-title fw-bold text-primary">Web Programming</h5>
-                            <p class="card-text text-muted">Building responsive websites using HTML5, CSS, JavaScript, and Bootstrap. Still learning a lot about what to add and what not to add</p>
+            <!-- RIGHT COLUMN: Intro + Interactive Cards + Experience -->
+            <div class="col-lg-8 d-flex flex-column gap-4">
+
+                <!-- Top Card: Greeting & About Me -->
+                <div class="bento-card p-4">
+                    <span class="section-tag mb-2 d-inline-block">About me in general</span>
+                    <h1 class="h2 fw-bold mb-3" id="timeGreeting">Hello, I'm Holden! (•‿•)</h1>
+                    <p class="text-secondary mb-3">
+                        I am a 20-year-old undergraduate student in <strong>Information Technology</strong>, currently taking Web Programming. 
+                        I enjoy learning new stuff—though not programming itself, I hate that part, while the rest is fine for me! 
+                        I enjoy everything else, I'm a big dog lover, and I'm pretty friendly.
+                    </p>
+
+                    <!-- Social / Quick Links Pills -->
+                    <div class="d-flex flex-wrap gap-2">
+                        <a href="https://github.com/EndDepthGames" target="_blank" class="link-pill link-primary-grad">GitHub (EndDepthGames) ↗</a>
+                        <a href="#experience" class="link-pill link-outline">My Courses ↗</a>
+                        <a href="#gallery" class="link-pill link-primary-grad">Photo Scrapbook ↗</a>
+                    </div>
+                </div>
+
+                <!-- Middle Row: 2 Side-by-Side Cards -->
+                <div class="row g-4">
+                    <!-- Left Middle Card: Current Vibe / Status -->
+                    <div class="col-md-6">
+                        <div class="bento-card p-4 h-100 d-flex flex-column justify-content-between">
+                            <div>
+                                <h2 class="h5 fw-bold mb-1">Current Mood & Vibe</h2>
+                                <p class="text-muted small mb-3">
+                                    What I'm usually doing when I'm not busy with schoolwork:
+                                </p>
+                            </div>
+                            <div class="vibe-box p-3 rounded-3">
+                                <div class="d-flex justify-content-between small fw-semibold mb-1">
+                                    <span>🎮 Gaming / Reading Manhwa</span>
+                                    <span class="text-primary">Online</span>
+                                </div>
+                                <div class="progress" style="height: 6px;">
+                                    <div class="progress-bar bg-primary" style="width: 75%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Middle Card: Interactive Surprise / Random Lines -->
+                    <div class="col-md-6">
+                        <div class="bento-card p-4 h-100 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="section-tag">Random button</span>
+                                    <span class="small fw-semibold text-muted" id="factCounter">1 / 4 quotes</span>
+                                </div>
+                                <p class="fw-semibold fs-6 mb-3" id="greetMessage">
+                                    Tap the button below for a surprise!
+                                </p>
+                            </div>
+                            <button id="greetBtn" class="btn bento-btn w-100 fw-semibold">
+                                Tap me for a surprise
+                            </button>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-4">
-                    <div class="card h-100 shadow-sm border-0 p-3 custom-card">
-                        <div class="card-body">
-                            <h5 class="card-title fw-bold text-primary">Mobile Programming</h5>
-                            <p class="card-text text-muted">Right now I'm currently trying to understand how Flutter works, and I'm not really good, but I know bits and pieces </p>
+
+                <!-- Bottom Card: Experience & Coursework -->
+                <div id="experience" class="bento-card p-4">
+                    <span class="section-tag mb-2 d-inline-block">Me in academe & experience</span>
+                    <div class="row g-3 align-items-center">
+                        <div class="col-md-7">
+                            <ul class="list-unstyled mb-3 small experience-list">
+                                <li class="mb-2">
+                                    <strong>Web Programming:</strong> Building responsive websites using HTML5, CSS, JavaScript, and Bootstrap—still learning what to add and what not to add.
+                                </li>
+                                <li class="mb-2">
+                                    <strong>Mobile Programming:</strong> Currently trying to understand how Flutter works; not really good yet, but I know bits and pieces.
+                                </li>
+                                <li class="mb-2">
+                                    <strong>Comsec:</strong> Really liking it so far because it involves scans and finding things—I'm good at it, and it might be my main goal!
+                                </li>
+                            </ul>
+                            <div class="callout-box p-3 rounded-3 small">
+                                <strong>Goal check:</strong> Even if coding isn't my favorite thing, Comsec keeps me motivated to keep exploring IT.
+                            </div>
+                        </div>
+
+                        <!-- Mini Status Table on the Right (like the reference card) -->
+                        <div class="col-md-5">
+                            <div class="mini-table-card p-3 rounded-3">
+                                <div class="d-flex justify-content-between border-bottom pb-2 mb-2 small">
+                                    <span class="fw-semibold">Web Programming</span>
+                                    <span class="badge bg-primary-subtle text-primary">IN PROGRESS</span>
+                                </div>
+                                <div class="d-flex justify-content-between border-bottom pb-2 mb-2 small">
+                                    <span class="fw-semibold">Mobile Prog (Flutter)</span>
+                                    <span class="badge bg-info-subtle text-info-emphasis">LEARNING</span>
+                                </div>
+                                <div class="d-flex justify-content-between small">
+                                    <span class="fw-semibold">Comsec</span>
+                                    <span class="badge bg-success-subtle text-success">FAVORITE</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-4">
-                    <div class="card h-100 shadow-sm border-0 p-3 custom-card">
-                        <div class="card-body">
-                            <h5 class="card-title fw-bold text-primary">Comsec</h5>
-                            <p class="card-text text-muted">I like it so far cause its scans and finding things and I'm good at it, but maybe this will be my goal</p>
+
+            </div>
+        </div>
+
+        <!-- SCRAPBOOK / PHOTO GALLERY SECTION -->
+        <section id="gallery" class="mt-5">
+            <div class="bento-card p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div>
+                        <span class="section-tag">Scrapbook</span>
+                        <h2 class="h4 fw-bold mb-0 mt-1">Photo Gallery</h2>
+                    </div>
+                    <span class="text-muted small">Click any photo to view full size</span>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="scrapbook-item rounded-4 overflow-hidden border">
+                            <img src="Screenshot 2026-12-01 215511.png" class="w-100 scrapbook-img clickable-img" alt="My group of friends in the state">
+                            <div class="p-3 bg-white text-center">
+                                <span class="fw-semibold small text-dark">Senior week off</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="scrapbook-item rounded-4 overflow-hidden border">
+                            <img src="lucy.png" class="w-100 scrapbook-img clickable-img" alt="The best quote I read">
+                            <div class="p-3 bg-white text-center">
+                                <span class="fw-semibold small text-dark">My favorite game collab and quote</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="scrapbook-item rounded-4 overflow-hidden border">
+                            <img src="Screenshot 2026-12-01 212503.png" class="w-100 scrapbook-img clickable-img" alt="My favorite Manhwa currently">
+                            <div class="p-3 bg-white text-center">
+                                <span class="fw-semibold small text-dark">My favorite Manhwa</span>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-
-        <!-- My hobbies section -->
-        <section id="hobbies" class="row justify-content-center mb-5">
-            <div class="col-md-8 text-center">
-                <div class="card shadow-sm border-0 p-4 custom-card">
-                    <h2 class="h3 fw-bold mb-3 text-primary">Hobbies & Interests</h2>
-                    <p class="text-muted mb-3">When I'm not doing anything, you could think about what I'm doing maybe right now:</p>
-                    <div class="d-flex flex-wrap justify-content-center gap-2">
-                        <span class="badge bg-primary fs-6 py-2 px-3">Gaming</span>
-                        <span class="badge bg-info text-dark fs-6 py-2 px-3">Reading Manga & Manhwa</span>
-                        <span class="badge bg-secondary fs-6 py-2 px-3">Doing assignments if there is one</span>
-                        <span class="badge bg-dark fs-6 py-2 px-3">Watching my shows</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Photo Gallery Section -->
-        <section id="gallery" class="text-center">
-            <h2 class="h3 fw-bold mb-4 text-white">Photo Gallery</h2>
-            <div class="row g-3 justify-content-center">
-                <div class="col-sm-6 col-md-4">
-                    <div class="card border-0 shadow-sm overflow-hidden">
-                        <img src="Screenshot 2026-12-01 215511.png" class="card-img-top gallery-img-full" alt="My group of friends in the state">
-                        <div class="card-body bg-white py-2">
-                            <small class="text-muted">Senior week off</small>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-sm-6 col-md-4">
-                    <div class="card border-0 shadow-sm overflow-hidden">
-                        <img src="lucy.png" class="card-img-top gallery-img-full" alt="The best quote i read">
-                        <div class="card-body bg-white py-2">
-                            <small class="text-muted">My favorite game collab and quote</small>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-sm-6 col-md-4">
-                    <div class="card border-0 shadow-sm overflow-hidden">
-                        <img src="Screenshot 2026-12-01 212503.png" class="card-img-top gallery-img-full" alt="My favorite Manhwa currently">
-                        <div class="card-body bg-white py-2">
-                            <small class="text-muted">My favorite Manhwa</small>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
     </main>
 
-   <!-- The footer -->
-    <footer class="bg-dark text-white text-center py-3 mt-5">
-        <div class="container">
-            <p class="mb-0 small">Hello, big; <span id="currentYear"></span> I hope y'all are having fun and pls leave a like</p>
-        </div>
+    <!-- Footer -->
+    <footer class="text-center py-4 text-muted small">
+        &copy; <span id="currentYear"></span> Holden • I hope y'all are having fun and pls leave a like
     </footer>
 
-    <!-- Bootstrap 5 JS Bundle CDN -->
+    <!-- Bootstrap Modal for Full Photo View -->
+    <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content rounded-4 border-0 shadow">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold" id="modalTitle">Photo Preview</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center pt-0">
+                    <img id="modalImage" src="" alt="Full View" class="img-fluid rounded-3" style="max-height: 80vh;">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- The custom JS -->
-    <script src="js/scripts.js?v=2"></script>
+    <!-- Custom JS -->
+    <script src="js/scripts.js?v=3"></script>
 </body>
 </html>
