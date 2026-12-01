@@ -47,3 +47,12 @@ html {
     object-position: top center;
     transition: opacity 0.3s ease;
 }
+
+/* Full vertical image without cropping top or bottom */
+.gallery-img-full {
+    width: 100%;
+    height: auto !important;
+    max-height: 520px;
+    object-fit: contain;
+    background-color: #0b132b;
+}
