@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", function () {
         yearSpan.textContent = new Date().getFullYear();
     }
 
-    // 2. Interactive "Say Hi!" button in the Hero section
+    // 2. Interactive button in the Hero section
     const greetBtn = document.getElementById("greetBtn");
     const greetMessage = document.getElementById("greetMessage");
 
@@ -20,7 +20,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (greetBtn && greetMessage) {
         greetBtn.addEventListener("click", function () {
-            // Pick a random greeting from the array
             const randomIndex = Math.floor(Math.random() * greetings.length);
             greetMessage.textContent = greetings[randomIndex];
         });
