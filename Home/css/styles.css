@@ -47,9 +47,3 @@ html {
     object-position: top center;
     transition: opacity 0.3s ease;
 }
-
-/* Use this if you want the entire vertical cover visible with zero cropping */
-.gallery-img-full {
-    object-fit: contain !important;
-    background-color: #14192b;
-}
