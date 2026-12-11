@@ -1,13 +1,13 @@
 document.addEventListener("DOMContentLoaded", function () {
 
     // 1. Set current year in footer
-    const yearSpan = document.getElementById("currentYear");
+    yearSpan = document.getElementById("currentYear");
     if (yearSpan) {
         yearSpan.textContent = new Date().getFullYear();
     }
 
     // 2. Dynamic Greeting based on time of day (like the reference card).
-    const timeGreeting = document.getElementById("timeGreeting");
+   timeGreeting = document.getElementById("timeGreeting");
     if (timeGreeting) {
         const hour = new Date().getHours();
         if (hour < 12) {
@@ -19,13 +19,12 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     }
 
-    // 3. Cycle through your surprise phrases on button click
-    const greetBtn = document.getElementById("greetBtn");
-    const greetMessage = document.getElementById("greetMessage");
-    const factCounter = document.getElementById("factCounter");
+    // 3. Cycle through your surprise phrases on button click ( Just in case I want to add greetings with an interactive button to show them)
+     greetBtn = document.getElementById("greetBtn");
+     greetMessage = document.getElementById("greetMessage");
+     factCounter = document.getElementById("factCounter");
 
-    const greetings = [
-        "Whoever moves is gay",
+     greetings = [
         "Rawr",
         "Can I get an UwU",
         "Who is a good boy?"
@@ -44,13 +43,13 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     // 4. Open Scrapbook images in full-size Modal when clicked
-    const clickableImages = document.querySelectorAll(".clickable-img");
-    const modalEl = document.getElementById("imageModal");
-    const modalImg = document.getElementById("modalImage");
-    const modalTitle = document.getElementById("modalTitle");
+     clickableImages = document.querySelectorAll(".clickable-img");
+     modalEl = document.getElementById("imageModal");
+     modalImg = document.getElementById("modalImage");
+     modalTitle = document.getElementById("modalTitle");
 
     if (modalEl && modalImg) {
-        const imageModal = new bootstrap.Modal(modalEl);
+         imageModal = new bootstrap.Modal(modalEl);
 
         clickableImages.forEach(function (img) {
             img.addEventListener("click", function () {
